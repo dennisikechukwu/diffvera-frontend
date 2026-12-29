@@ -2,6 +2,8 @@
 
 Nuxt 4, Vue, TypeScript, Tailwind CSS, and Hugeicons. Stages one and two implement the full landing page with an authored TypeScript pull request review, How it works, Features, Architecture rules, FAQ, Final CTA, and Footer. Stage three adds GitHub sign-in and repository-connection screens. Landing-page actions lead to `/sign-in`; real GitHub authentication remains disabled. Development-stage announcements are excluded from the product UI.
 
+**Live:** https://diffvera.vercel.app · The Spring Boot API is in the [Diffvera backend repository](https://github.com/dennisikechukwu/diffvera-backend).
+
 From this directory:
 
 ```bash
